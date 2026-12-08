@@ -1,8 +1,9 @@
-[gd_scene load_steps=4 format=2]
+[gd_scene load_steps=5 format=2]
 
 [ext_resource path="res://main.gd" type="Script" id=1]
 [ext_resource path="res://player.tscn" type="PackedScene" id=2]
 [ext_resource path="res://icon.png" type="Texture" id=3]
+[ext_resource path="res://item.tscn" type="PackedScene" id=4]
 
 [node name="Main" type="Node2D"]
 script = ExtResource( 1 )
@@ -20,5 +21,20 @@ position = Vector2( 512, 300 )
 [node name="Sprite" type="Sprite" parent="."]
 position = Vector2( 300, 300 )
 texture = ExtResource( 3 )
+
+[node name="Item" parent="Sprite" instance=ExtResource( 4 )]
+position = Vector2( 200, 200 )
+
+[node name="Item2" parent="Sprite" instance=ExtResource( 4 )]
+position = Vector2( 800, 150 )
+
+[node name="Item3" parent="Sprite" instance=ExtResource( 4 )]
+position = Vector2( 700, 500 )
+
+[node name="Item4" parent="Sprite" instance=ExtResource( 4 )]
+position = Vector2( 300, 550 )
+
+[node name="Item5" parent="Sprite" instance=ExtResource( 4 )]
+position = Vector2( 900, 400 )
 
 [connection signal="timeout" from="CicloTimer" to="." method="_on_CicloTimer_timeout"]
