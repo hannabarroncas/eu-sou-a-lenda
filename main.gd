@@ -95,3 +95,8 @@ func _ready():
 	connect("amanheceu", self, "_ao_amanhecer")
 
 	comecar_dia()
+
+func _process(delta):
+	$CanvasLayer/LabelItens.text = "Itens: " + str($Player.itens)
+
+	$CanvasLayer/LabelVida.text = "Vida: " + str($Player.vida)
